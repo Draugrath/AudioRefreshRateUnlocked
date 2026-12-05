@@ -1,6 +1,6 @@
 # Audio Refresh Rate Unlocked
 
-An SKSE plugin that makes 3D sounds update their position and panning every 10 ms instead of every 67 to 100 ms, so they move smoothly instead of in steps
+An SKSE plugin that munlocks 3D sounds position update.
 
 Supports Skyrim SE and AE up to 1.7.104
 
